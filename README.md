@@ -93,6 +93,16 @@ I grew up in Tanzania, where a lot of everyday work still runs on paper, phone c
 
 ---
 
+## 🎬 Church Attendance App in action
+
+<p align="center">
+  <a href="https://church-attendance-app-nci3.onrender.com">
+    <img src="./assets/church-attendance-demo.gif" alt="Church Attendance App demo: signing in, recording a service, the records list, editing a record, attendance insights charts and managing users" width="100%"/>
+  </a>
+</p>
+
+---
+
 ## 🗺️ Experience timeline
 
 <p align="center">
