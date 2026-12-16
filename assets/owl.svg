@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="195" viewBox="0 0 220 195">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1E90FF"/>
+      <stop offset="1" stop-color="#0A3D7A"/>
+    </linearGradient>
+    <style>
+      .t{font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif}
+      .owl{animation:bob 3s ease-in-out infinite;transform-origin:110px 150px}
+      @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+      .lid{animation:blink 4s infinite;transform-origin:center;transform-box:fill-box}
+      @keyframes blink{0%,92%,100%{transform:scaleY(0)}95%{transform:scaleY(1)}}
+      .flame{animation:flick 1.2s ease-in-out infinite;transform-origin:center bottom;transform-box:fill-box}
+      @keyframes flick{0%,100%{transform:scale(1)}50%{transform:scale(1.12,0.92)}}
+    </style>
+  </defs>
+  <rect width="220" height="195" rx="14" fill="#061A33"/>
+  <!-- branch -->
+  <rect x="35" y="146" width="150" height="9" rx="4.5" fill="#7C5A3A"/>
+  <path d="M170 150 q14 -10 22 -4" stroke="#7C5A3A" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <ellipse cx="192" cy="140" rx="8" ry="4" fill="#22C55E" transform="rotate(-30 192 140)"/>
+  <g class="owl">
+    <!-- ears -->
+    <path d="M72 52 L80 26 L95 46 Z" fill="#0A66C2"/>
+    <path d="M148 52 L140 26 L125 46 Z" fill="#0A66C2"/>
+    <!-- body -->
+    <ellipse cx="110" cy="95" rx="48" ry="56" fill="url(#body)"/>
+    <!-- belly -->
+    <ellipse cx="110" cy="112" rx="30" ry="34" fill="#BFE3FF"/>
+    <path d="M96 104 q4 5 8 0 M108 104 q4 5 8 0 M120 104 q4 5 8 0 M102 116 q4 5 8 0 M114 116 q4 5 8 0" stroke="#7DB8EA" stroke-width="2" fill="none"/>
+    <!-- wings -->
+    <path d="M63 90 q-10 30 8 52 q4 -28 -8 -52z" fill="#0A4F99"/>
+    <path d="M157 90 q10 30 -8 52 q-4 -28 8 -52z" fill="#0A4F99"/>
+    <!-- eyes -->
+    <circle cx="92" cy="72" r="17" fill="#fff"/>
+    <circle cx="128" cy="72" r="17" fill="#fff"/>
+    <circle cx="94" cy="73" r="8" fill="#061A33"/>
+    <circle cx="126" cy="73" r="8" fill="#061A33"/>
+    <circle cx="97" cy="70" r="2.6" fill="#fff"/>
+    <circle cx="129" cy="70" r="2.6" fill="#fff"/>
+    <ellipse class="lid" cx="92" cy="72" rx="17.5" ry="17.5" fill="#0A66C2"/>
+    <ellipse class="lid" cx="128" cy="72" rx="17.5" ry="17.5" fill="#0A66C2"/>
+    <!-- grad cap -->
+    <path d="M80 40 L110 28 L140 40 L110 52 Z" fill="#0B1220"/>
+    <path d="M140 40 v14" stroke="#FBBF24" stroke-width="2"/>
+    <circle cx="140" cy="56" r="3" fill="#FBBF24"/>
+    <!-- beak -->
+    <path d="M104 86 L116 86 L110 97 Z" fill="#F59E0B"/>
+    <!-- feet -->
+    <path d="M96 146 v6 M101 146 v6 M119 146 v6 M124 146 v6" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- streak flame -->
+  <path class="flame" d="M40 118 c-10 -12 0 -24 4 -30 c2 8 10 10 10 20 c0 8 -6 12 -14 10z" fill="#38BDF8"/>
+  <path class="flame" d="M42 116 c-4 -6 0 -12 3 -15 c1 5 5 6 5 11 c0 4 -4 6 -8 4z" fill="#E0F2FE"/>
+  <text class="t" x="110" y="180" font-size="13" font-weight="700" fill="#7DD3FC" text-anchor="middle">Keep the streak alive!</text>
+</svg>
