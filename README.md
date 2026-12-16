@@ -52,7 +52,7 @@ I grew up in Tanzania, where a lot of everyday work still runs on paper, phone c
       <p>
         <img src="https://img.shields.io/badge/Java_21-0A66C2?style=flat-square&logo=openjdk&logoColor=white"/>
         <img src="https://img.shields.io/badge/Spring_Boot-0A66C2?style=flat-square&logo=springboot&logoColor=white"/>
-        <img src="https://img.shields.io/badge/MySQL-0A66C2?style=flat-square&logo=mysql&logoColor=white"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-0A66C2?style=flat-square&logo=postgresql&logoColor=white"/>
         <img src="https://img.shields.io/badge/Claude_API-0A66C2?style=flat-square&logo=anthropic&logoColor=white"/>
       </p>
       <a href="https://www.propertymanager.co.tz">🔗 propertymanager.co.tz</a>
