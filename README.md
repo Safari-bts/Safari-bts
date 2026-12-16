@@ -92,7 +92,7 @@ I grew up in Tanzania, where a lot of everyday work still runs on paper, phone c
 </p>
 <p align="center">
   <sub>Sped up 2× · invented demo data</sub><br/>
-  <a href="./assets/property-manager-demo.mp4"><img src="https://img.shields.io/badge/▶_Watch_full_demo-1:37-0A66C2?style=for-the-badge" alt="Watch full demo"/></a>
+  <a href="https://raw.githubusercontent.com/Safari-bts/Safari-bts/main/assets/property-manager-demo.mp4"><img src="https://img.shields.io/badge/⬇_Full_demo_(MP4)-1:37-0A66C2?style=for-the-badge" alt="Download full demo video"/></a>
   <a href="https://www.propertymanager.co.tz"><img src="https://img.shields.io/badge/Try_it-propertymanager.co.tz-1E90FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Try it"/></a>
 </p>
 
