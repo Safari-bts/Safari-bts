@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://brightsafari.space/"><img src="https://img.shields.io/badge/Portfolio-brightsafari.space-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/bright-safari/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <img src="https://img.shields.io/badge/Open%20to-opportunities-2EA44F?style=for-the-badge" alt="Open to opportunities"/>
 </p>
 
@@ -92,8 +93,7 @@
 
 <p align="center">
   <a href="https://brightsafari.space/"><img src="https://img.shields.io/badge/Website-brightsafari.space-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-  <!-- Add your LinkedIn: replace YOUR-LINKEDIN below and uncomment -->
-  <!-- <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a> -->
+  <a href="https://www.linkedin.com/in/bright-safari/"><img src="https://img.shields.io/badge/LinkedIn-bright--safari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
 <p align="center"><i>“Building useful things, one commit at a time.”</i></p>
