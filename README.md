@@ -87,7 +87,7 @@ I grew up in Tanzania, where a lot of everyday work still runs on paper, phone c
 
 <p align="center">
   <a href="https://www.propertymanager.co.tz">
-    <img src="./assets/property-manager-demo.gif" alt="Property Manager demo: dashboard, properties, recording an M-Pesa payment, and Claude drafting a rent reminder in Kiswahili and English" width="100%"/>
+    <img src="./assets/property-manager-demo-v2.gif" alt="Property Manager demo: dashboard, properties, recording an M-Pesa payment, and Claude drafting a rent reminder in Kiswahili and English" width="100%"/>
   </a>
 </p>
 
