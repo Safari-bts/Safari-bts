@@ -17,7 +17,7 @@
 - 🎓 Studying **Computer Science & Artificial Intelligence**
 - 🌍 I build practical tools for real communities: landlords in East Africa, church teams and more
 - 🤖 Working toward a career in **AI engineering**, and already putting LLMs into real products
-- 🌱 Currently learning: machine learning, cloud deployment and system design
+- 🌱 Currently learning: **machine learning**
 
 ---
 
